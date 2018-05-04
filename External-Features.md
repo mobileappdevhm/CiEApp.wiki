@@ -35,3 +35,8 @@
 - Collect metrics (Number of users, courses registered, etc.)
 - Used for improving the application
 - [Firebase Analytics](https://firebase.google.com/docs/analytics/)
+
+### Contributors
+- Andreas Neumeier
+- Sean Wallace
+- Tobias Redl
