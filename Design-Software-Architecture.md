@@ -1,6 +1,8 @@
 # List of all arc42 Chapters:
 **Finished Chapters are marked with ✔️** 
 
+**Chapters that are being edited are marked with 💩**
+
 **Chapters that need editing are marked with ❗️**
 
 - [Introduction and Goals](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/IntroductionAndGoals.md) ❗️ 
