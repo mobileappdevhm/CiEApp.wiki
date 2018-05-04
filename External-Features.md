@@ -1,4 +1,6 @@
 ## Calendar Export
+- Sync schedule to Google Calendar or some other native calendar application on your device.
+- Export entire schedule as an image.
 
 ## Google Maps
 
