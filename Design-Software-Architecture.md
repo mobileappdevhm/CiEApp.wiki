@@ -5,7 +5,7 @@
 
 **Chapters that need editing are marked with ❗️**
 
-- [Introduction and Goals](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/IntroductionAndGoals.md) ❗️ 
+- [Introduction and Goals](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/IntroductionAndGoals.md) ✔️ 
 - [Architecture Constraints](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/ArchitectureConstraints.md) ❗️  
 - [Building Block View](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/BuildingBlockView.md) ❗️ 
 - [Cross-Cutting Concepts](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/Cross-CuttingConcepts.md) ❗️ 
