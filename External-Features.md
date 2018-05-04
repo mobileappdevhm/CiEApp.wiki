@@ -1,11 +1,14 @@
 ## Calendar Export
 - Sync schedule to Google Calendar or some other native calendar application on your device.
 - Export entire schedule as a ICAL calendar file extension or an image.
+- [Google Calender API Documentation](https://developers.google.com/calendar/)
+- [Information about ICAL](https://en.wikipedia.org/wiki/ICalendar)
 
 ## Google Maps
 - Navigate from your current location to the building of the class is located in.
 - See current GPS location natively in your phone.
 - An option to open and see in Google Maps if the app is available.
+- [Maps API Documentation](https://developers.google.com/maps/)
 
 ## Default Mail App
 - Open the phone's selected default native mail application to contact professors.
@@ -31,6 +34,4 @@
 ## Firebase Analytics
 - Collect metrics (Number of users, courses registered, etc.)
 - Used for improving the application
-
-Contributors
-Andreas, Tobias, Sean
+- [Firebase Analytics](https://firebase.google.com/docs/analytics/)
