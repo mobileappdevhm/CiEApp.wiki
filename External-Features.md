@@ -31,3 +31,6 @@
 ## Firebase Analytics
 - Collect metrics (Number of users, courses registered, etc.)
 - Used for improving the application
+
+###Contributors
+Andreas, Tobias, Sean
