@@ -32,5 +32,5 @@
 - Collect metrics (Number of users, courses registered, etc.)
 - Used for improving the application
 
-###Contributors
+Contributors
 Andreas, Tobias, Sean
