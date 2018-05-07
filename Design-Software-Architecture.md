@@ -16,6 +16,6 @@
 - [Runtime View](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/RuntimeView.md) ❗️ 
 - [Solution Strategy](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/SolutionStrategy.md) ✔️ 
 - [System Scope and Context](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/SystemScopeAndContext.md) ✔️
-- [Glossary](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/Glossary.md) 💩 
+- [Glossary](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/Glossary.md) ✔️  
 
 > [Whole Arc42 Template](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/arc42-template-EN.md)
