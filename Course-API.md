@@ -81,9 +81,9 @@
 ***
 
 
- **Contributers:**
-Oliver Hauser 
-Eduard Bartolovic
+ **Contributers:** <br>
+Oliver Hauser <br>
+Eduard Bartolovic <br>
 Felix Peither
 
 
