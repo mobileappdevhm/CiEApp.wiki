@@ -1,0 +1,80 @@
+
+**API calls that we need, but don't exist yet:**
+ 
+ **1.** GET api3/Courses/GetAllCourses\
+ **2.** GET api3/Courses/GetCourse?ID={CourseID}\
+ **3.** GET api3/Faculty/GetAllCourses?ID={FacultyID} (return also availability for students from other departments)\
+ **4.** POST api3/Courses/ApplyForCourse?id={courseID}&UserID={userID}\
+ **5.** GET api3/Account/GetUserData?UserID={userID} (department, name, etc.)\
+ **6.** GET api3/Account/GetCourses
+
+***
+
+**Return values that we would expect:** <br>
+
+ **1:** <br>{\
+  &emsp;"Course": [\
+   &emsp;{\
+   &emsp;&emsp;“CourseId”: “sample string 1”,\
+   &emsp;&emsp;“CourseName”: “sample string 2”,\
+   &emsp;&emsp; “CourseLecturer”: “sample string 3”,\
+   &emsp;&emsp;“CourseFaculty”: “sample number”,\
+   &emsp;&emsp;“CourseStatus”: “sample string 4”,\
+   &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
+   &emsp;&emsp;“Room”: “sample string 6”,\
+   &emsp;}\
+ &emsp; {\
+  &emsp;&emsp;“CourseId”: “sample string 1”,\
+  &emsp;&emsp;“CourseName”: “sample string 2”,\
+  &emsp;&emsp;“CourseLecturer”: “sample string 3”,\
+  &emsp;&emsp;“CourseFaculty”: “sample number”,\
+  &emsp;&emsp;“CourseStatus”: “sample string 4”,\
+  &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+  &emsp;&emsp;“AvailableSlots”: “sample number2”,\
+  &emsp;&emsp;“Room”: “sample string 6”,\
+  &emsp;}\
+ &emsp;{\
+   &emsp;&emsp;“CourseId”: “sample string 1”,\
+   &emsp;&emsp;“CourseName”: “sample string 2”,\
+   &emsp;&emsp;“CourseLecturer”: “sample string 3”,\
+   &emsp;&emsp;“CourseFaculty”: “sample number”,\
+   &emsp;&emsp;“CourseStatus”: “sample string 4”,\
+   &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
+   &emsp;&emsp;“Room”: “sample string 6”,\
+  &emsp;}\
+  &emsp;]\
+}
+
+
+ **2:** <br> {\
+  &emsp;"Course": [\
+    &emsp;{\
+      &emsp;&emsp;“CourseId”: “sample string 1”,\
+      &emsp;&emsp;“CourseName”: “sample string 2”,\
+      &emsp;&emsp;“CourseLecturer”: “sample string 3”,\
+      &emsp;&emsp;“CourseFaculty”: “sample number”,\
+      &emsp;&emsp;“CourseStatus”: “sample string 4”,\
+      &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+      &emsp;&emsp;“AvailableSlots”: “sample number2”,\
+      &emsp;&emsp;“Room”: “sample string 6”,\
+    &emsp;&emsp;}\
+  ]\
+}
+
+ **3:** Like 1. but depending on department
+
+ **5:** <br>
+{\
+ &emsp;“User”:[\
+  &emsp;{\
+   &emsp;&emsp;“UserName”:”sample String 1”\
+   &emsp;&emsp;“UserRealName”:”sample String 1”\
+   &emsp;&emsp;“UserDepartment”:”fk01 - fk14”\
+   &emsp;&emsp;“...”:”...”\
+  &emsp;}\
+ &emsp;]\
+}
+
+
