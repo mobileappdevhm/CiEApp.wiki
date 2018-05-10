@@ -9,7 +9,7 @@
 - [Architecture Constraints](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/ArchitectureConstraints.md) ✔️(?)
 - [Building Block View](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/BuildingBlockView.md) ❗️ 
 - [Cross-Cutting Concepts](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/Cross-CuttingConcepts.md) ✔️
-- [Deployment View](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/DeploymentView.md) 💩 
+- [Deployment View](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/DeploymentView.md) ✔️
 - [Design Decisions](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/DesignDecisions.md) ✔️ 
 - [Quality Requirements](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/QualityRequirements.md) ✔️
 - [Risks and Technical Debts](https://github.com/mobileappdevhm/CiEApp/blob/master/docs/architecture/RisksAndTechnicalDebts.md) ✔️ 
