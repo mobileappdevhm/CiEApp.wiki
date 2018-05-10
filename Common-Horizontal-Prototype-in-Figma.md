@@ -26,9 +26,9 @@ The following describes the sequence of the CiE app and the usage of every view.
         * List of all visiting courses of each student
         * Date, time and room of when the lecture takes place
       - Export 
-        * Selection of the data format 
+        * Selection of the data format (PDF, Excel, Photo, Google Calendar, iCal)
         * Date, time and room of when the lecture takes place
-      - pop-up: pdf created
+        * Pop-Up-Window: PDF created
    4. Profile
       - overview
       - progress status
