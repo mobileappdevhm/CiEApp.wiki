@@ -10,6 +10,7 @@ The following describes the sequence of the CiE app and the usage of every view.
  You can sign in as an user or enter as a guest 
 
  ### Introduction page
+ Short introduction of the HM (can be skipped)
 
  ### Search Function
  Show available courses for the student
@@ -27,7 +28,7 @@ The following describes the sequence of the CiE app and the usage of every view.
    2. Favorites
       - List of all marked courses without any time conflict 
       - Pop-Up-Window: Course Information
-      - Sign in to primuss to register for a course
+      - Sign in to primuss to register for a course via external link
       - Pop-Up-Window: Time Conflict
    3. Schedule
       - Overview 
@@ -46,7 +47,7 @@ The following describes the sequence of the CiE app and the usage of every view.
         * Visited courses 
    5. Contacts
       - Contact Data of each professor in each department
-      - Write Email to lecturer
+      - Write Email to lecturer for course information
    6. Locations
       - List of all campusses (Lothstraße, Karlsstraße and Pasing)
       - Map of each campus.
