@@ -5,7 +5,7 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 # Views
 
  1. Login page
- 2. Intro
+ 2. Intro* 
  3. Home
    * Courses
    * Favourites
