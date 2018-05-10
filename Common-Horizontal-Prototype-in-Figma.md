@@ -54,7 +54,7 @@ The following page describes the sequence of the CiE app and the usage of every 
       - Write Email to lecturer for course information
    6. Locations
       - List of each campus (Lothstraße, Karlsstraße and Pasing)
-      - Map of each campus with the means of transport
+      - Map of each campus with information about the means of transport
 
   ### About 
   Courses in English version 0.9 <br>
