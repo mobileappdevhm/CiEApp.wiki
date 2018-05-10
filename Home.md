@@ -1,15 +1,10 @@
 **Wiki for Common CiE App Spec**
 
 * Software Architecture (Lead: Ben)
-
 * Course API (Lead: Oliver)
-
 * Product Backlog/Feature List (Lead: Mario)
-
 * external features/interfaces needed (Lead: Tobias)
-
 * UI Design (Lead: Justine)
-
 * Common Horizontal Prototype (Figma) (Lead: Guiseppe)
 
 ______
