@@ -36,9 +36,9 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 
 
   ### Contributors
-  Lana Massad 
-  Giuseppe Sapia
-  Xuan Ngoc Thai Vo 
-  Aditya Januar Hariyanto
-  Florian Folger
-  Phum Tanggasemsun
+  Lana Massad <br>
+  Giuseppe Sapia <br>
+  Xuan Ngoc Thai Vo <br>
+  Aditya Januar Hariyanto <br>
+  Florian Folger <br>
+  Phum Tanggasemsun 
