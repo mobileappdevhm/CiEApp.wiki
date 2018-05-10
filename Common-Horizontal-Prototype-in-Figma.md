@@ -7,14 +7,13 @@ The following describes the sequence of the CiE app and the usage of every view.
 # Views
 
  ### Login page
- You can login as a user or guest 
+ You can sign in as an user or enter as a guest 
+
  ### Introduction page
- ### Navigation Drawer
- Shortcuts to the important features (home, course registration, schedule, location, settings, about and logout)
 
  ### Home 
    1. Courses
-      - List of all courses of each department
+      - List of all available courses of each department
       - Pop-Up-Window: Course Information
    2. Favorites
       - List of all marked courses without any time conflict 
@@ -30,13 +29,23 @@ The following describes the sequence of the CiE app and the usage of every view.
         * Date, time and room of when the lecture takes place
         * Pop-Up-Window: PDF created
    4. Profile
-      - overview
-      - progress status
+      - Overview
+        * Shows the profile picture of the student 
+      - Progress Status
+        * Accumulated Credit Points
+        * Visited courses of the student
    5. Contacts
       - contact data
    6. Locations
-      - list with all locations of each campus
-      - map of every campus.
+      - List of all campusses (Lothstraße, Karlsstraße and Pasing)
+      - Map of each campus.
+
+  ### Navigation Drawer
+  Shortcuts to main features (home, profile, course registration, schedule, location, settings, about and logout)
+
+  ### Search Function
+  Show available courses for each student
+
   ### About 
   Courses in English version 0.9 <br>
   Copyright Team Figma <br>
