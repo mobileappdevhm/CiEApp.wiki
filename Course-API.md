@@ -86,4 +86,8 @@ Oliver Hauser <br>
 Eduard Bartolovic <br>
 Felix Peither
 
-
+ **Comments:**
+* I am missing the following information:
+  - location of class (Campus & Building)
+  - Days and Times of classes (list of days and times)
+ 
