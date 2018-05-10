@@ -7,12 +7,12 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
  1. Login page
  2. Intro
  3. Home
- * Courses
- * Favourites
- * Shedule
- * Profile
- * Contacts
- * Locations
+   * Courses
+   * Favourites
+   * Shedule
+   * Profile
+   * Contacts
+   * Locations
 
 
 
