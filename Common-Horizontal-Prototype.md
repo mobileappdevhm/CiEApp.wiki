@@ -4,7 +4,7 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 
 # Views
 
- ## Login page
+ ###  Login page
  ## Intro
  ## Home
    1. Courses
