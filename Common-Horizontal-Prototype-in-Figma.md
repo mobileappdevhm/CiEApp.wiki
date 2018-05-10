@@ -4,7 +4,7 @@ The following describes the sequence of the CiE app and the usage of every view.
 
 [Horizontal Prototype](https://www.figma.com/proto/KxV5wVCuL4IHVF2AQqV2ZOIc/Sequence-CiE?node-id=1%3A17&scaling=contain)
 
-[Sequence Chart](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
+[Sequence Chart in Figma](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
 
 # Sequence 
 [Horizontal Prototype (pdf)](https://github.com/mobileappdevhm/CiEApp/wiki/PDF/HorizonPDF.pdf)
