@@ -16,10 +16,17 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
       - sign in to primuss
       - pop-up: time conflict
    3. Shedule
+      - overview
+      - export
+      - pop-up: pdf created
    4. Profile
+      - overview
+      - progress status
    5. Contacts
+      - contact data
    6. Locations
-
+      - list with all locations of each campus
+      - map of every campus.
 
 
 
