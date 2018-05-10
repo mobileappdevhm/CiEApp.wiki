@@ -22,7 +22,7 @@ The following describes the sequence of the CiE app and the usage of every view.
       - Pop-Up-Window: Time Conflict
    3. Schedule
       - Overview 
-        * List of all visiting courses of each student
+        * List of all visiting courses of the student
         * Date, time and room of when the lecture takes place
       - Export 
         * Selection of the data format (PDF, Excel, Photo, Google Calendar, iCal)
