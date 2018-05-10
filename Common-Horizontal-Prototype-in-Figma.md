@@ -7,7 +7,7 @@ The following describes the sequence of the CiE app and the usage of every view.
 [Sequence Chart](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
 
 # Sequence 
-
+[Horizontal Prototype (pdf)](https://github.com/mobileappdevhm/CiEApp/wiki/PDF/HorizonPDF.pdf)
 
 # Views
 
