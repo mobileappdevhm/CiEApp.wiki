@@ -43,13 +43,13 @@ The following describes the sequence of the CiE app and the usage of every view.
         * shows the profile picture of the student 
         * user name
       - Progress Status
-        * Accumulated Credit Points
-        * Visited courses 
+        * accumulated Credit Points
+        * completed courses 
    5. Contacts
       - Contact Data of each professor in each department
       - Write Email to lecturer for course information
    6. Locations
-      - List of all campusses (Lothstraße, Karlsstraße and Pasing)
+      - List of each campus (Lothstraße, Karlsstraße and Pasing)
       - Map of each campus.
 
   ### About 
