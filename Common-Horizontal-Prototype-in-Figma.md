@@ -11,6 +11,15 @@ The following describes the sequence of the CiE app and the usage of every view.
 
  ### Introduction page
 
+ ### Search Function
+ Show available courses for the student
+
+ ### Navigation Drawer
+ Shortcuts to main features (home, profile, course registration, schedule, location, settings, about and logout)
+
+ ### Settings 
+ Interactive change of the language (Available languages: german, english)
+
  ### Home 
    1. Courses
       - List of all available courses of each department
@@ -30,21 +39,17 @@ The following describes the sequence of the CiE app and the usage of every view.
         * Pop-Up-Window: PDF created
    4. Profile
       - Overview
-        * Shows the profile picture of the student 
+        * shows the profile picture of the student 
+        * user name
       - Progress Status
         * Accumulated Credit Points
-        * Visited courses of the student
+        * Visited courses 
    5. Contacts
-      - contact data
+      - Contact Data of each professor in each department
+      - Write Email to lecturer
    6. Locations
       - List of all campusses (Lothstraße, Karlsstraße and Pasing)
       - Map of each campus.
-
-  ### Navigation Drawer
-  Shortcuts to main features (home, profile, course registration, schedule, location, settings, about and logout)
-
-  ### Search Function
-  Show available courses for each student
 
   ### About 
   Courses in English version 0.9 <br>
