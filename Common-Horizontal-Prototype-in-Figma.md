@@ -6,8 +6,8 @@ The following describes the sequence of the CiE app and the usage of every view.
 
 [Sequence Chart](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
 
-# Sequence as image
-![Sequence](C:\Users\giuseppe94\Desktop\Mobile Anwendungen\Sprint_0_Team_Figma\Concept.png)
+# Sequence 
+
 
 # Views
 
