@@ -2,20 +2,21 @@ The following describes the sequence of the CiE app and the usage of every view.
 
 You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wVCuL4IHVF2AQqV2ZOIc/Sequence-CiE?node-id=1%3A17&scaling=contain)
 
+[Sequence Chart](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
+
 # Views
 
  ### Login page
- You can login as a user or guest and register if you're new
- Introduction page with common information about the HM
+ You can login as a user or guest 
+ ### Introduction page
  ### Navigation Drawer
- Shortcuts to the 
- ### About Page 
- Description of the current version and 
+ Shortcuts to the important features (home, course registration, schedule, location, settings, about and logout)
+
  ### Home 
    1. Courses
       - list with all courses
       - pop-up: course information
-   2. Favourites
+   2. Favorites
       - list with all marked courses
       - pop-up: course information
       - sign in to primuss
@@ -32,7 +33,10 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
    6. Locations
       - list with all locations of each campus
       - map of every campus.
-
+  ### About 
+  Courses in English version 0.9 <br>
+  Copyright Team Figma <br>
+  Patent pending
 
   ### Contributors
   Lana Massad <br>
