@@ -4,16 +4,16 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 
 # Views
 
- 1. Login page
- 2. Intro* 
- 3. Home
-   * Courses
-   * Favourites
-   * Shedule
-   * Profile
-   * Contacts
-   * Locations
+ ## Login page
+ ## Intro
+ ## Home
+   1. Courses
+   2. Favourites
+   3. Shedule
+   4. Profile
+   5. Contacts
+   6. Locations
 
 
 
-## 
+
