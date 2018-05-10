@@ -5,8 +5,10 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 # Views
 
  ###  Login page
- ## Intro
- ## Home
+ ### Intro
+ ###
+***
+ Home
    1. Courses
    2. Favourites
    3. Shedule
