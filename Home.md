@@ -5,4 +5,4 @@ Welcome to the CiEApp wiki!
 
 [Course API](https://github.com/mobileappdevhm/CiEApp/wiki/Course-API)
 
-[Common Horizontal Prototype (Figma)](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-(Figma))
+[Common Horizontal Prototype in Figma](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-(Figma))
