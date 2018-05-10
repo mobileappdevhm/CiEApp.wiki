@@ -1,8 +1,13 @@
 The following describes the sequence of the CiE app and the usage of every view.  
 
+# Figma
+
 [Horizontal Prototype](https://www.figma.com/proto/KxV5wVCuL4IHVF2AQqV2ZOIc/Sequence-CiE?node-id=1%3A17&scaling=contain)
 
 [Sequence Chart](https://www.figma.com/file/4iwJlpyTQeU8EONyVxkXC6/Sequence-CiE-PDF)
+
+# Sequence as image
+[Sequence](C:\Users\giuseppe94\Desktop\Mobile Anwendungen\Sprint_0_Team_Figma\Concept.png)
 
 # Views
 
