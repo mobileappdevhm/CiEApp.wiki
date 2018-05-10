@@ -4,9 +4,14 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 
 # Views
 
- ###  Login page
- You can continue as a guest or register or login as user 
+ ### Login page
+ You can continue as a guest, login as user or register if you're a new user 
  ### Intro
+ Introduction page with common information about the HM
+ ### Navigation Drawer
+ Shortcuts to the 
+ ### About Page 
+ Description of the current version and 
  ### Home 
    1. Courses
       - list with all courses
@@ -30,4 +35,10 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
       - map of every campus.
 
 
-
+  ### Contributors
+  Lana Massad
+  Giuseppe Sapia
+  Xuan Ngoc Thai Vo 
+  Aditya Januar Hariyanto
+  Florian Folger
+  Phum Tanggasemsun
