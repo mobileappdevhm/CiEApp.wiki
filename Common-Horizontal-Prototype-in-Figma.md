@@ -14,16 +14,20 @@ The following describes the sequence of the CiE app and the usage of every view.
 
  ### Home 
    1. Courses
-      - list with all courses
-      - pop-up: course information
+      - List of all courses of each department
+      - Pop-Up-Window: Course Information
    2. Favorites
-      - list with all marked courses
-      - pop-up: course information
-      - sign in to primuss
-      - pop-up: time conflict
-   3. Shedule
-      - overview
-      - export
+      - List of all marked courses without any time conflict 
+      - Pop-Up-Window: Course Information
+      - Sign in to primuss to register for a course
+      - Pop-Up-Window: Time Conflict
+   3. Schedule
+      - Overview 
+        * List of all visiting courses of each student
+        * Date, time and room of when the lecture takes place
+      - Export 
+        * Selection of the data format 
+        * Date, time and room of when the lecture takes place
       - pop-up: pdf created
    4. Profile
       - overview
