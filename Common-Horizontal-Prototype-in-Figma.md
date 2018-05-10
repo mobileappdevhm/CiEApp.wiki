@@ -13,7 +13,7 @@ The following describes the sequence of the CiE app and the usage of every view.
  Short introduction of the HM (can be skipped)
 
  ### Search Function
- Show available courses for the student
+ Search for available courses for the student
 
  ### Navigation Drawer
  Shortcuts to main features (home, profile, course registration, schedule, location, settings, about and logout)
