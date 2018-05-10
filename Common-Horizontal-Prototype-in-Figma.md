@@ -5,7 +5,7 @@ You can find our horizontal prototype [here.](https://www.figma.com/proto/KxV5wV
 # Views
 
  ### Login page
- You can continue as a guest, login as user or register if you're a new user 
+ You can login as a user or guest and register if you're a new user 
  ### Intro
  Introduction page with common information about the HM
  ### Navigation Drawer
