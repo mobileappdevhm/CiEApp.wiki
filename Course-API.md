@@ -10,7 +10,7 @@
 
 ***
 
-**Return values that we would expect (in jason):** <br>
+**Return values that we would expect (in json):** <br>
 
  **1:** <br>{\
   &emsp;"Course": [\
