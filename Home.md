@@ -10,10 +10,10 @@
 ______
 
 
-[Common Horizontal Prototype in Figma](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-in-Figma)
+[Product Backlog](https://docs.google.com/document/d/1ToeoDpaGMN3bgvJopB67P6taWdaB5k7np2TSiufGznA/edit?usp=sharing)
 
 [Course API](https://github.com/mobileappdevhm/CiEApp/wiki/Course-API)
 
 [External Features](https://github.com/mobileappdevhm/CiEApp/wiki/External-Features)
 
-[Product Backlog](https://docs.google.com/document/d/1ToeoDpaGMN3bgvJopB67P6taWdaB5k7np2TSiufGznA/edit?usp=sharing)
+[Common Horizontal Prototype in Figma](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-in-Figma)
