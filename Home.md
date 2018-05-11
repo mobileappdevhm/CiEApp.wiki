@@ -8,7 +8,7 @@
 * Common Horizontal Prototype (Figma) (Lead: Guiseppe)
 
 ______
-[Software Architecture] (https://github.com/mobileappdevhm/CiEApp/wiki/Design-Software-Architecture)
+[Software Architecture](https://github.com/mobileappdevhm/CiEApp/wiki/Design-Software-Architecture)
 
 [Product Backlog](https://docs.google.com/document/d/1ToeoDpaGMN3bgvJopB67P6taWdaB5k7np2TSiufGznA/edit?usp=sharing)
 
