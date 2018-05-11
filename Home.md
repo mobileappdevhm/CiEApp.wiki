@@ -17,3 +17,5 @@ ______
 [External Features](https://github.com/mobileappdevhm/CiEApp/wiki/External-Features)
 
 [Common Horizontal Prototype in Figma](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-in-Figma)
+
+[UI Design of individual screens](https://github.com/mobileappdevhm/CiEApp/wiki/UI-Design)
