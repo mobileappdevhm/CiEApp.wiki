@@ -3,14 +3,14 @@
  
  **1.** GET api3/Courses/GetAllCourses\
  **2.** GET api3/Courses/GetCourse?ID={CourseID}\
- **3.** GET api3/Faculty/GetAllCourses?ID={FacultyID} (return also availability for students from other departments)\
+ **3.** GET api3/Faculty/GetAllCourses?ID={FacultyID}\
  **4.** POST api3/Courses/ApplyForCourse?id={courseID}&UserID={userID}\
  **5.** GET api3/Account/GetUserData?UserID={userID} (department, name, etc.)\
  **6.** GET api3/Account/GetCourses
 
 ***
 
-**Return values that we would expect:** <br>
+**Return values that we would expect (in jason):** <br>
 
  **1:** <br>{\
   &emsp;"Course": [\
@@ -21,7 +21,8 @@
    &emsp;&emsp;“CourseFaculty”: “sample number”,\
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
-   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
+   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+   &emsp;&emsp;“AvailableSlots”: “sample number5”,\
    &emsp;&emsp;“Room”: “sample string 6”,\
    &emsp;}\
  &emsp; {\
@@ -31,6 +32,7 @@
   &emsp;&emsp;“CourseFaculty”: “sample number”,\
   &emsp;&emsp;“CourseStatus”: “sample string 4”,\
   &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+  &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
   &emsp;&emsp;“Room”: “sample string 6”,\
   &emsp;}\
@@ -41,6 +43,7 @@
    &emsp;&emsp;“CourseFaculty”: “sample number”,\
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
    &emsp;&emsp;“AvailableSlots”: “sample number2”,\
    &emsp;&emsp;“Room”: “sample string 6”,\
   &emsp;}\
@@ -57,6 +60,7 @@
       &emsp;&emsp;“CourseFaculty”: “sample number”,\
       &emsp;&emsp;“CourseStatus”: “sample string 4”,\
       &emsp;&emsp;“CourseDescription”: “sample string 5”,\
+      &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
       &emsp;&emsp;“AvailableSlots”: “sample number2”,\
       &emsp;&emsp;“Room”: “sample string 6”,\
     &emsp;&emsp;}\
