@@ -19,7 +19,7 @@ Labels | basic features
 --- | ---
 Motivation | As a user, I want to be able see campus / location of courses. 
 Acceptance criteria | Campus location information visible.
-Labels | basic features
+Labels | 
 
 &nbsp; | View Lecturers contact data
 --- | ---
