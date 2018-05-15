@@ -10,7 +10,7 @@
 ______
 [Software Architecture](https://github.com/mobileappdevhm/CiEApp/wiki/Design-Software-Architecture)
 
-[Product Backlog](https://docs.google.com/document/d/1ToeoDpaGMN3bgvJopB67P6taWdaB5k7np2TSiufGznA/edit?usp=sharing)
+[Product Backlog](https://github.com/mobileappdevhm/CiEApp/wiki/Product-Backlog)
 
 [Course API](https://github.com/mobileappdevhm/CiEApp/wiki/Course-API)
 
