@@ -96,3 +96,4 @@ Felix Peither
   - location of class (Campus & Building)
   - Days and Times of classes (list of days and times)
  
+### if you have any further idea please comment here:
