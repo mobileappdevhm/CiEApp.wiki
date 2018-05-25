@@ -19,3 +19,5 @@ ______
 [Common Horizontal Prototype in Figma](https://github.com/mobileappdevhm/CiEApp/wiki/Common-Horizontal-Prototype-in-Figma)
 
 [UI Design of individual screens](https://github.com/mobileappdevhm/CiEApp/wiki/UI-Design)
+
+[CiE Server](https://github.com/mobileappdevhm/CiEApp/wiki/CiE-Server-cie.cs.hm.edi)
