@@ -21,3 +21,4 @@ ______
 [UI Design of individual screens](https://github.com/mobileappdevhm/CiEApp/wiki/UI-Design)
 
 [CiE Server](https://github.com/mobileappdevhm/CiEApp/wiki/CiE-Server-cie.cs.hm.edi)
+![coarse architecture diagram](https://raw.githubusercontent.com/mobileappdevhm/CiEApp/master/docs/IMG_20180525_115829.jpg)
