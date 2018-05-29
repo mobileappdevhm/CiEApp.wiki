@@ -7,6 +7,7 @@
  **4.** POST api3/Courses/ApplyForCourse?id={courseID}&UserID={userID}\
  **5.** GET api3/Account/GetUserData?UserID={userID} (department, name, etc.)\
  **6.** GET api3/Account/GetCourses
+ **7.** GET api2/Account/GetPersonalDatesSpan?UserId={UserId}&From={From}&Until={Until} TIMETABLE
 
 ***
 
