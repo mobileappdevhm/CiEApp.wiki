@@ -22,8 +22,9 @@
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
    &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
-   &emsp;&emsp;“AvailableSlots”: “sample number5”,\
-   &emsp;&emsp;“Room”: “sample string 6”,\
+   &emsp;&emsp;“CourseECTS”: “sample string 6”,\
+   &emsp;&emsp;“AvailableSlots”: “sample number7”,\
+   &emsp;&emsp;“Room”: “sample string 8”,\
    &emsp;}\
  &emsp; {\
   &emsp;&emsp;“CourseId”: “sample string 1”,\
@@ -33,6 +34,7 @@
   &emsp;&emsp;“CourseStatus”: “sample string 4”,\
   &emsp;&emsp;“CourseDescription”: “sample string 5”,\
   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+  &emsp;&emsp;“CourseECTS”: “sample string 6”,\
   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
   &emsp;&emsp;“Room”: “sample string 6”,\
   &emsp;}\
@@ -43,7 +45,8 @@
    &emsp;&emsp;“CourseFaculty”: “sample number”,\
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
-   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\  
+   &emsp;&emsp;“CourseECTS”: “sample string 6”,\
    &emsp;&emsp;“AvailableSlots”: “sample number2”,\
    &emsp;&emsp;“Room”: “sample string 6”,\
   &emsp;}\
@@ -61,6 +64,7 @@
       &emsp;&emsp;“CourseStatus”: “sample string 4”,\
       &emsp;&emsp;“CourseDescription”: “sample string 5”,\
       &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+      &emsp;&emsp;“CourseECTS”: “sample string 6”,\
       &emsp;&emsp;“AvailableSlots”: “sample number2”,\
       &emsp;&emsp;“Room”: “sample string 6”,\
     &emsp;&emsp;}\
@@ -77,6 +81,7 @@
    &emsp;&emsp;“UserName”:”sample String 2”\
    &emsp;&emsp;“UserFirstName”:”sample String 3”\
    &emsp;&emsp;“UserLastName”:”sample String 4”\
+   &emsp;&emsp;“UserSemester”:”sample String 4”\
    &emsp;&emsp;“UserDepartment”:”fk01 - fk14”\
    &emsp;&emsp;“UserStatus”:”sample String5”\
    &emsp;&emsp;“UserAttendingCourses”:”sample List<String>”\
@@ -90,7 +95,7 @@
 
 
  **Contributers:** <br>
-Oliver Hauser <br>
+Oliver Hauser, ohauser@hm.edu <br>
 Eduard Bartolovic <br>
 Felix Peither
 
