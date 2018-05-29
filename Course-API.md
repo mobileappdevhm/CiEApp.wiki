@@ -74,9 +74,12 @@
  &emsp;“User”:[\
   &emsp;{\
    &emsp;&emsp;“UserID”:”sample number1”\
-   &emsp;&emsp;“UserName”:”sample String 1”\
-   &emsp;&emsp;“UserRealName”:”sample String 1”\
+   &emsp;&emsp;“UserName”:”sample String 2”\
+   &emsp;&emsp;“UserFirstName”:”sample String 3”\
+   &emsp;&emsp;“UserLastName”:”sample String 4”\
    &emsp;&emsp;“UserDepartment”:”fk01 - fk14”\
+   &emsp;&emsp;“UserStatus”:”sample String5”\
+   &emsp;&emsp;“UserAttendingCourses”:”sample List<String>”\
    &emsp;&emsp;“...”:”...”\
   &emsp;}\
  &emsp;]\
