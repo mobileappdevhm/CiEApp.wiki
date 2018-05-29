@@ -21,7 +21,7 @@
    &emsp;&emsp;“CourseFaculty”: “sample number”,\
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
-   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2 (1-3 for green yellow red) ],\
    &emsp;&emsp;“CourseECTS”: “sample string 6”,\
    &emsp;&emsp;“AvailableSlots”: “sample number7”,\
    &emsp;&emsp;“Room”: “sample string 8”,\
@@ -33,7 +33,7 @@
   &emsp;&emsp;“CourseFaculty”: “sample number”,\
   &emsp;&emsp;“CourseStatus”: “sample string 4”,\
   &emsp;&emsp;“CourseDescription”: “sample string 5”,\
-  &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\
+  &emsp;&emsp;“CourseFacultyAvailable”: [sample number2 (1-3 for green yellow red) ],\
   &emsp;&emsp;“CourseECTS”: “sample string 6”,\
   &emsp;&emsp;“AvailableSlots”: “sample number2”,\
   &emsp;&emsp;“Room”: “sample string 6”,\
@@ -45,7 +45,7 @@
    &emsp;&emsp;“CourseFaculty”: “sample number”,\
    &emsp;&emsp;“CourseStatus”: “sample string 4”,\
    &emsp;&emsp;“CourseDescription”: “sample string 5”,\
-   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2, sample number3 ,sample number4],\  
+   &emsp;&emsp;“CourseFacultyAvailable”: [sample number2 (1-3 for green yellow red) ],\
    &emsp;&emsp;“CourseECTS”: “sample string 6”,\
    &emsp;&emsp;“AvailableSlots”: “sample number2”,\
    &emsp;&emsp;“Room”: “sample string 6”,\
