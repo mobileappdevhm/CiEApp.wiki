@@ -1,13 +1,36 @@
+For our project we use only the API's with the api/v2 route. The API's which are available under https://nine.wi.hm.edu/help are &#10071;**irrelevant**&#10071; for our project.
+
+***
+
+We'll update the wiki as soon as Mr. Hinz informs us about new api implementations. <br>
+**Last edit: 5th, June 2018**
+
+***
+
 Time schedule for Mr. Hinz to implement the Course API: 
 
 **Sprint 2:** 
 * User login &#9989; available <br>
-&ensp; Link: https://nine.wi.hm.edu/api2/Account/GetUserId?UserName={UserName}&Password={Password} <br>
-&ensp; - Insert for {UserName} your HM E-Mail address <br>
-&ensp; - Insert for {Password} the password you've chosen for your nine account <br>
-&ensp; - Returns **userid** if **successful**. e.g. `userId:"00000aaa-aa00-00aa-0000-aaaa000a0aaa"` <br>
-&ensp; - Returns an **empty string** if **failed**. e.g. `userId: ""` <br>
-* Fetch user data &#10060; not yet available <br>
+&ensp; Link: https://nine.wi.hm.edu/api/v2/account/login <br>
+&ensp; - The API call has to be done via a **POST** request. <br>
+&ensp; - username and password need to be send in the body (content-type: application/json).
+```
+{
+   username: "test@hm.edu", //insert your own email address
+   password: "mypassword", //insert your own password
+}
+```
+&ensp; - The response will contain information about the student in JSON format. 
+```
+{
+   "user": {
+      "id": "00000aaa-aa00-00aa-0000-aaaa000a0aaa", //user id
+      "firstName": "Max",
+      "lastName": "Mustermann",
+   },
+   "curriculum": "WIM"  
+}
+```
 * Fetch course data  &#9989; available <br>
 &ensp; Link: https://nine.wi.hm.edu/api/v2/courses/FK%2013/CIE/SoSe%2018 <br>
 &ensp; - Returns all courses in English (&#10071;**at the moment only for department 09**&#10071;) <br>
@@ -60,11 +83,6 @@ Time schedule for Mr. Hinz to implement the Course API:
 **Sprint 3:**
 * Apply for courses (Lottery System) &#10060; not yet available <br>
 * Course status (check if user/student received the course) &#10060; not yet available <br>
-
-***
-We'll update the wiki as soon as Mr. Hinz informs us about new api implementations. <br>
-**Last edit: 4th, June 2018**
-***
 
  **Contributors:** <br>
 Oliver Hauser, ohauser@hm.edu <br>
