@@ -32,6 +32,9 @@ Time schedule for Mr. Hinz to implement the Course API:
 }
 ```
 * Fetch course data  &#9989; available <br>
+&ensp; Link: https://nine.wi.hm.edu/Help/Api/GET-api-v2-courses-organiser-curriculum-semester <br>
+&ensp; - Get explicit courses
+
 &ensp; Link: https://nine.wi.hm.edu/api/v2/courses/FK%2013/CIE/SoSe%2018 <br>
 &ensp; - Returns all courses in English (&#10071;**at the moment only for department 09**&#10071;) <br>
 &ensp; - Responses have the following structure: <br>
@@ -81,8 +84,14 @@ Time schedule for Mr. Hinz to implement the Course API:
 ```
 ***
 **Sprint 3:**
-* Apply for courses (Lottery System) &#10060; not yet available <br>
-* Course status (check if user/student received the course) &#10060; not yet available <br>
+* Apply for courses (Lottery System) &#9989; available <br>
+* Course status &#9989; available <br>
+
+Use this to register for courses:
+https://nine.wi.hm.edu/Help/Api/POST-api-v2-courses-subscribe
+
+Retrieve the courses you've applied for:
+https://nine.wi.hm.edu/Help/Api/POST-api-v2-courses-subscriptions
 
  **Contributors:** <br>
 Oliver Hauser, ohauser@hm.edu <br>
