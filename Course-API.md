@@ -3,7 +3,7 @@ For our project we use only the API's with the api/v2 route. The API's which are
 ***
 
 We'll update the wiki as soon as Mr. Hinz informs us about new api implementations. <br>
-**Last edit: 5th, June 2018**
+**Last edit: 21th, June 2018**
 
 ***
 
