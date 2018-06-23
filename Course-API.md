@@ -87,7 +87,7 @@ Time schedule for Mr. Hinz to implement the Course API:
 * Apply for courses (Lottery System) &#9989; available <br>
 * Course status &#9989; available <br>
 
-Use this to register for courses:
+Register for courses:
 https://nine.wi.hm.edu/Help/Api/POST-api-v2-courses-subscribe
 
 Retrieve the courses you've applied for:
